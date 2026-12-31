@@ -1,0 +1,134 @@
+{
+  "entradas": [
+    {
+      "id": 1,
+      "nome": "Bruschetta al Pomodoro",
+      "descricao": "Pão italiano tostado com tomate maduro, alho, manjericão fresco e azeite virgem extra.",
+      "preco": 6.5,
+      "imagem": "images-menu/bruschetta-al-pomodoro.avif"
+    },
+    {
+      "id": 2,
+      "nome": "Carpaccio di Manzo",
+      "descricao": "Fatias finas de carne de vaca com rúcula, lascas de parmesão e molho de limão e azeite.",
+      "preco": 11,
+      "imagem": "images-menu/Carpaccio-di-Manzo.avif"
+    },
+    {
+      "id": 3,
+      "nome": "Caprese Classica",
+      "descricao": "Mussarela de búfala fresca, rodelas de tomate, manjericão e redução de vinagre balsâmico.",
+      "preco": 8.5,
+      "imagem": "images-menu/Caprese-Classica.jpg"
+    },
+    {
+      "id": 4,
+      "nome": "Arancini alla Siciliana",
+      "descricao": "Bolinhos de risoto empanados e fritos recheados com ragù e queijo fundido.",
+      "preco": 7.5,
+      "imagem": "images-menu/Arancini-alla-Siciliana.jpg"
+    },
+    {
+      "id": 5,
+      "nome": "Focaccia al Rosmarino",
+      "descricao": "Massa fofa assada no forno com alecrim fresco, flor de sal e azeite.",
+      "preco": 5.5,
+      "imagem": "images-menu/focaccia-al-rosmarino.jpg"
+    },
+    {
+      "id": 16,
+      "nome": "Pão de Queijo",
+      "descricao": "teste",
+      "preco": 1.25,
+      "imagem": "images-menu/1798731125510-pao-de-queijo.webp"
+    },
+    {
+      "id": 17,
+      "nome": "Pão de alho a brasileira",
+      "descricao": "pão com pasta de alho",
+      "preco": 5.75,
+      "imagem": "images-menu/1798554061307-pao-de-alho.webp"
+    }
+  ],
+  "pratosPrincipais": [
+    {
+      "id": 6,
+      "nome": "Spaghetti alla Carbonara",
+      "descricao": "Esparguete envolvido em molho cremoso de gema de ovo, pecorino romano, guanciale e pimenta-preta.",
+      "preco": 14.5,
+      "imagem": "images-menu/carbonara.webp"
+    },
+    {
+      "id": 7,
+      "nome": "Risotto ai Funghi Porcini",
+      "descricao": "Arroz arbóreo cozinhado lentamente com cogumelos porcini, caldo aromático, manteiga e parmesão.",
+      "preco": 15,
+      "imagem": "images-menu/risotto-ai-funghi.avif"
+    },
+    {
+      "id": 8,
+      "nome": "Lasagna alla Bolognese",
+      "descricao": "Camadas de massa fresca com molho ragù de carne, bechamel caseiro e queijo gratinado.",
+      "preco": 14,
+      "imagem": "images-menu/Lasagna-alla-Bolognese.webp"
+    },
+    {
+      "id": 9,
+      "nome": "Pizza Margherita",
+      "descricao": "Massa de fermentação lenta com molho de tomate san marzano, mussarela, manjericão e azeite.",
+      "preco": 12.5,
+      "imagem": "images-menu/Pizza-Margherita.webp"
+    },
+    {
+      "id": 10,
+      "nome": "Ossobuco alla Milanese",
+      "descricao": "Vitela estufada lentamente até ficar bem tenra, servida com gremolata e acompanhamento tradicional.",
+      "preco": 18.5,
+      "imagem": "images-menu/Ossobuco-alla-Milanese.webp"
+    },
+    {
+      "id": 18,
+      "nome": "Feijoada brasileira",
+      "descricao": "feijão preto, carne de porco",
+      "preco": 23.5,
+      "imagem": "images-menu/1798554198722-feijoada.webp"
+    }
+  ],
+  "sobremesas": [
+    {
+      "id": 11,
+      "nome": "Tiramisù Classico",
+      "descricao": "Camadas de palitos de la reine embebidos em café espresso e creme leve de mascarpone com cacau.",
+      "preco": 6,
+      "imagem": "images-menu/Tiramisu-Classico.jpg"
+    },
+    {
+      "id": 12,
+      "nome": "Panna Cotta ai Frutti di Bosco",
+      "descricao": "Sobremesa cremosa de natas cozidas servida com calda caseira de frutos vermelhos.",
+      "preco": 5.5,
+      "imagem": "images-menu/Panna-Cotta-ai-Frutti-di-Bosco.jpg"
+    },
+    {
+      "id": 13,
+      "nome": "Cannoli Siciliani",
+      "descricao": "Massa crocante frita recheada com creme doce de ricota e raspas de laranja ou chocolate.",
+      "preco": 6.5,
+      "imagem": "images-menu/Cannoli-Siciliani.jpg"
+    },
+    {
+      "id": 14,
+      "nome": "Gelato Artigianale al Pistacchio",
+      "descricao": "Gelado artesanal cremoso de pistácio.",
+      "preco": 5,
+      "imagem": "images-menu/Gelato-Artigianale-al-Pistacchio.webp"
+    },
+    {
+      "id": 15,
+      "nome": "Torta Caprese",
+      "descricao": "Bolo húmido de chocolate amargo e amêndoa moída, sem farinha, polvilhado com açúcar em pó.",
+      "preco": 6,
+      "imagem": "images-menu/torta-caprese.avif"
+    }
+  ]
+}

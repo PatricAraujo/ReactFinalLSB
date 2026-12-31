@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Sara Margarida Cordeiro Monteiro",
+    "email": "sara.c.mon@gmail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "client"
+  },
+  {
+    "name": "patricaraujo",
+    "email": "patric@mail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "client"
+  },
+  {
+    "name": "gestor",
+    "email": "gestor@mail",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "gestor"
+  },
+  {
+    "name": "cozinheiro",
+    "email": "cozinha@mail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "cozinha"
+  }
+]

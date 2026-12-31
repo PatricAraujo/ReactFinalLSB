@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Gestor Restaurante",
+    "email": "gestor@mail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "gestor"
+  },
+  {
+    "name": "Cliente Exemplo",
+    "email": "cliente@mail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "consumidor"
+  },
+  {
+    "name": "Chef Cozinha",
+    "email": "cozinha@mail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "cozinha"
+  },
+  {
+    "name": "Patric",
+    "email": "patricmaico@mail.com",
+    "password": "12345678",
+    "termsAndConditions": true,
+    "role": "consumidor"
+  }
+]

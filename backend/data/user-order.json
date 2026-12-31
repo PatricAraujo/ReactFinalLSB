@@ -1,0 +1,56 @@
+[
+  {
+    "id": 11,
+    "nome": "Tiramisù Classico",
+    "descricao": "Camadas de palitos de la reine embebidos em café espresso e creme leve de mascarpone com cacau.",
+    "preco": 6,
+    "imagem": "images-menu/Tiramisu-Classico.jpg",
+    "clienteNome": "Cliente Exemplo",
+    "status": "pendente"
+  },
+  {
+    "id": 6,
+    "nome": "Spaghetti alla Carbonara",
+    "descricao": "Esparguete envolvido em molho cremoso de gema de ovo, pecorino romano, guanciale e pimenta-preta.",
+    "preco": 14.5,
+    "imagem": "images-menu/carbonara.webp",
+    "clienteNome": "Cliente Exemplo",
+    "status": "pendente"
+  },
+  {
+    "id": 1,
+    "nome": "Bruschetta al Pomodoro",
+    "descricao": "Pão italiano tostado com tomate maduro, alho, manjericão fresco e azeite virgem extra.",
+    "preco": 6.5,
+    "imagem": "images-menu/bruschetta-al-pomodoro.avif",
+    "clienteNome": "Cliente Exemplo",
+    "status": "pendente"
+  },
+  {
+    "id": 14,
+    "nome": "Gelato Artigianale al Pistacchio",
+    "descricao": "Gelado artesanal cremoso de pistácio.",
+    "preco": 5,
+    "imagem": "images-menu/Gelato-Artigianale-al-Pistacchio.webp",
+    "clienteNome": "Patric",
+    "status": "pendente"
+  },
+  {
+    "id": 6,
+    "nome": "Spaghetti alla Carbonara",
+    "descricao": "Esparguete envolvido em molho cremoso de gema de ovo, pecorino romano, guanciale e pimenta-preta.",
+    "preco": 14.5,
+    "imagem": "images-menu/carbonara.webp",
+    "clienteNome": "Patric",
+    "status": "pendente"
+  },
+  {
+    "id": 16,
+    "nome": "Pão de Queijo",
+    "descricao": "teste",
+    "preco": 1.25,
+    "imagem": "images-menu/1798731125510-pao-de-queijo.webp",
+    "clienteNome": "Patric",
+    "status": "pendente"
+  }
+]
